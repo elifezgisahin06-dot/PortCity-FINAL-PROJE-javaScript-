@@ -1,0 +1,35 @@
+
+body { transition: 0.4s; background-color: #f4f4f4; color: #333; }
+.header { background-color: #1381ad; }
+.nav-menu { background-color: #64bae4; }
+
+
+.dark-theme {
+    background-color: #121212 !important;
+    color: #ffffff !important;
+}
+.dark-theme .header { background-color: #000000 !important; }
+.dark-theme .nav-menu { background-color: #1a1a1a !important; }
+
+
+.red-theme {
+    background-color: #4d0000 !important; 
+    color: #ffffff !important;
+}
+.red-theme .header { background-color: #b30000 !important; }
+.red-theme .nav-menu { background-color: #800000 !important; }
+
+
+.active-page { background-color: #8bec65 !important; color: black !important; }
+.img-zoom { transform: scale(1.1); transition: 0.3s; cursor: pointer; }
+
+.active-page {
+    background-color: #f1c40f !important; 
+    color: black !important;
+}
+
+.img-zoom {
+    transform: scale(1.2);
+    transition: 0.3s;
+    cursor: pointer;
+}
